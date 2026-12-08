@@ -18,28 +18,28 @@
   "dependencies": {
     "@azure/core-auth": "^1.11.0",
     "@azure/identity": "^4.14.1",
-    "@azure/keyvault-keys": "^4.10.2",
+    "@azure/keyvault-keys": "^4.11.0",
     "@azure/keyvault-secrets": "^4.12.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/fonts": "0.14.0",
-    "@nuxt/icon": "2.6.3",
+    "@nuxt/icon": "2.6.5",
     "@nuxt/scripts": "0.13.4",
-    "@nuxt/ui": "4.13.0",
-    "@unhead/vue": "^2.1.18",
+    "@nuxt/ui": "4.13.1",
+    "@unhead/vue": "^2.1.19",
     "eslint": "^9.39.5",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.1",
     "nuxt-auth-utils": "0.5.34",
     "tailwindcss": "^4.3.5",
     "typescript": "^5.9.3",
-    "vue": "3.5.46",
+    "vue": "3.5.47",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@iconify-json/lucide": "^1.2.157",
-    "@iconify-json/simple-icons": "^1.2.103",
-    "@vitest/coverage-v8": "5.1.1",
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105",
+    "@vitest/coverage-v8": "5.1.2",
     "h3": "1.15.11",
-    "vitest": "^5.1.1",
-    "vue-tsc": "^3.3.14"
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.0"
   }
 }
