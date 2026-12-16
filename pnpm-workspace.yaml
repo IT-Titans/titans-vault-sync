@@ -12,7 +12,7 @@ allowBuilds:
   esbuild: false
   vue-demi: false
 
-# Lifts three transitive dependencies above versions with open advisories.
+# Lifts four transitive dependencies above versions with open advisories.
 # Each entry is scoped to the one parent that pins the old version. Remove an
 # entry when the parent itself allows the patched version.
 overrides:
@@ -25,3 +25,9 @@ overrides:
   # readdir-glob 3 (through nitropack and archiver 8) declares ^10.2.2;
   # readdir-glob 4 declares ^11.0.1, but archiver has no release that uses it.
   'readdir-glob>minimatch': ^11.0.1
+  # 22 advisories, fixed in tar 8 only (GHSA-7c32-79xj-j3jp in 8.0.2).
+  # @mapbox/node-pre-gyp 2.0.3 (through nitropack and @vercel/nft) declares ^7.4.0
+  # and is written for tar 7: its install, package and testpackage commands do not
+  # work with tar 8. Nothing here runs them. The build only asks node-pre-gyp where
+  # a prebuilt binary would be, which needs no tar.
+  '@mapbox/node-pre-gyp>tar': ^8.1.0
